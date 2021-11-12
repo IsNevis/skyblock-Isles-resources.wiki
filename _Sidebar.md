@@ -5,7 +5,7 @@
 ### **How To**
 * **[[Upscale images]]**
 * **[[Get Item NBT]]**
-* **[[Get A Symbol]]**
+* **[[Get A Special Character]]**
 * **[[Get Player Head Texture]]**
 * **[[Render Player Heads]]**
 * **[[Render Item and Blocks]]**
