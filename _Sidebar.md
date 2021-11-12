@@ -3,10 +3,13 @@
 * **[[Resources]]**
 
 ### **How To**
+* **[[Upscale images]]**
 * **[[Get Item NBT]]**
+* **[[Get A Symbol]]**
 * **[[Get Player Head Texture]]**
 * **[[Render Player Heads]]**
-* **[[Render Item]]**
+* **[[Render Item and Blocks]]**
 * **[[Make Isometric Renders]]**
-* **[[Upscale images]]**
+* **[[Join server with WikiTools]]**
+* **[[Get Placed Player Head Texture]]**
 * **[[Get NPC Skin]]**
