@@ -3,10 +3,10 @@
 * **[[Resources]]**
 
 ### **How To**
-* **[[Get NPC Skin]]**
-* **[[Get Tooltips(Lore)]]**
+* **[[Get Item NBT]]**
 * **[[Get Player Head Texture]]**
-* **[[Make Player Head Renders]]**
+* **[[Render Player Heads]]**
+* **[[Render Item]]**
 * **[[Make Isometric Renders]]**
-* **[[Make Item Renders]]**
 * **[[Upscale images]]**
+* **[[Get NPC Skin]]**
