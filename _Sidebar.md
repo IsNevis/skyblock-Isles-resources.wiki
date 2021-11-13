@@ -3,6 +3,7 @@
 
 ### **Resources**
 * **[[Color Codes]]**
+* **[[High Quality Images]]**
 
 
 ### **How To**
