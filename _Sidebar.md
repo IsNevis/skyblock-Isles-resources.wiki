@@ -1,6 +1,9 @@
-## **Contents**
+# **Contents**
 * **[[Home]]**
-* **[[Resources]]**
+
+### **Resources**
+* **[[Color Codes]]**
+
 
 ### **How To**
 * **[[Upscale images]]**
